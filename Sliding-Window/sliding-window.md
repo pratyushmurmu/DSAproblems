@@ -13,3 +13,7 @@ You should consider Sliding Window whenever a problem has these characteristics:
 - **Contiguous Elements:** You are looking for a subarray or substring (elements must be adjacent).
 
 - **Optimization Goal:** You are asked to find a maximum, minimum, longest, shortest, or target value across contiguous elements.
+
+
+
+
