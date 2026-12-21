@@ -5,9 +5,10 @@ import java.util.Stack;
 
 public class valid_parenthesis {
     public static void main(String[] args){
-        Scanner input = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
         System .out.println("Enter a string to check for valid parentheses: ");
-        String s = input.nextLine(); // Read the user's input string
+        String s = sc.nextLine(); // Read the user's input string
+        sc.close();
         Stack<Character> stack = new Stack<>();
         boolean isValid = true;
 
