@@ -1,14 +1,14 @@
-//{package valid_parenthesis;
+//package valid_parenthesis;
 
 import java.util.Scanner;
 import java.util.Stack;
 
 public class valid_parenthesis {
     public static void main(String[] args){
-        Scanner sc = new Scanner(System.in);
+        Scanner input = new Scanner(System.in);
         System .out.println("Enter a string to check for valid parentheses: ");
-        String s = sc.nextLine(); // Read the user's input string
-        sc.close();
+        String s = input.nextLine(); // Read the user's input string
+        input.close();
         Stack<Character> stack = new Stack<>();
         boolean isValid = true;
 
