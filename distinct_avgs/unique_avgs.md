@@ -1,4 +1,4 @@
-# Number of Distinct Averages:
+# 2465. Number of Distinct Averages:
 
 You are given a **0-indexed** integer array `nums` of **even** length.
 
